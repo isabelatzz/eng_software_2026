@@ -18,4 +18,11 @@ public class Calculadora {
         }
         return a / b;
     }
+    public int potencia(int base, int expoente) {
+        return (int) Math.pow(base, expoente);
+    }
+
+    public int resto(int a, int b) {
+        return a % b;
+    }
 }
